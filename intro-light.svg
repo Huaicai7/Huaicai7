@@ -1,0 +1,7 @@
+---
+layout: null
+permalink: /assets/intro-light.svg
+ink: "#292723"
+---
+{%- capture profile_source -%}{% include_relative README.md %}{%- endcapture -%}
+{% include profile.svg %}

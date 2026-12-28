@@ -1,0 +1,10 @@
+{%- assign lines = profile_source | newline_to_br | split: '<br />' -%}
+{%- assign first = lines[1] | strip | escape -%}
+{%- assign second = lines[2] | strip | escape -%}
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="52" viewBox="0 0 460 52" role="img" aria-labelledby="intro">
+  <title id="intro">{{ first }} {{ second }}</title>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="{{ page.ink }}">
+    <text x="1" y="18">{{ first }}</text>
+    <text x="1" y="44">{{ second }}</text>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+---
+layout: null
+permalink: /assets/intro-dark.svg
+ink: "#eeeae3"
+---
+{%- capture profile_source -%}{% include_relative README.md %}{%- endcapture -%}
+{% include profile.svg %}
